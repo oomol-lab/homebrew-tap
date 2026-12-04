@@ -1,9 +1,9 @@
 cask "closeup" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.4"
-  sha256 arm:   "ed535b60f029c3242e2acb9c47df01efb56195491e16fcff1519b47a3eb4e4ba",
-         intel: "692f8625845bb1062115fb536f8479fced13f33adc324f03041320c13a4052f9"
+  version "1.0.5"
+  sha256 arm:   "e333a56b9e9e5e23fa45374357ebf75954c7f4c9ffae3268e44535819ea8e07a",
+         intel: "52906b8eec4d381cce6bafb9730e283009bf5ee3694f622833595700cf25e71a"
 
   url "https://github.com/oomol-lab/CloseUp/releases/download/v#{version}/CloseUp-#{version}-#{arch}.zip"
   name "CloseUp"
