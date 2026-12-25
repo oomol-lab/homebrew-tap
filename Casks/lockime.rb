@@ -1,9 +1,9 @@
 cask "lockime" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.7.2"
-  sha256 arm:   "dfdf29af04d9704a289eacc22a8786fa8269d0adff0c11102ec3a15943ede5c2",
-         intel: "38519603c126e219c5f935e58bc529909d779523ecf8ba05372b4ec8a35264ab"
+  version "1.7.3"
+  sha256 arm:   "da1bacb66f42ba3a362ce53335fd83ceef40860d20932ab266534ccbff8412a6",
+         intel: "c5a2144566d73c1d78be8bb0fc9e4595fd8d5b943c4d187b32027d8acdee58e0"
 
   url "https://github.com/oomol-lab/LockIME/releases/download/v#{version}/LockIME-#{version}-#{arch}.zip"
   name "LockIME"
